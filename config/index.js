@@ -7,6 +7,6 @@ module.exports = {
   configKey: process.env.CONFIG_KEY,
   adminUsername: process.env.ADMIN_USERNAME,
   adminPassword: process.env.ADMIN_PASSWORD,
-  secretKey: process.env.JWT_SECRET,
-  jwtExpires: process.env.JWT_EXPIRES,
+  secretKey: "tuyen-sinh-26-27",
+  jwtExpires: "1d",
 };
